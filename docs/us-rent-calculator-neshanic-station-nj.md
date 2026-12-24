@@ -1,0 +1,13 @@
+# Neshanic Station, NJ Rent Calculator: How Much Can I Afford?
+
+> The typical rent in Neshanic Station, NJ is $2,144. To keep it at 30% of income, you need about $85,760 a year; the median household makes $221,395.
+
+## What the data shows
+
+1. What rent can I afford on $60,000 in Neshanic Station? $1,500 a month at 30% of income, below the typical rent.
+2. The typical rent in Neshanic Station, NJ is $2,144. To keep it at 30% of income, you need about $85,760 a year; the median household makes $221,395.
+3. What salary do you need to rent in Neshanic Station? About $85,760 a year for the typical rent of $2,144.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent-calculator/neshanic-station-nj](https://www.aptologia.com/us/rent-calculator/neshanic-station-nj)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
